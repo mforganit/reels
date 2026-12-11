@@ -1,0 +1,27 @@
+# M for Ganit — answer key for comment replies (fetched by the reply tasks every run)
+
+## How to read short comments (owner, 11 Dec)
+A reel can ask up to THREE things: (1) a MID-VIDEO vote/question shown on screen (line number, Team C/P, option A/B/C, haan/na, score), (2) the END challenge = the pinned comment, (3) BOOK. Match the comment's form to the question it answers:
+- a bare line number ("3", "line 3") → the mid-video "Kaunsi line galat hai?" question
+- "C" / "P" / "Chiku" / "Pinki" → the mid-video team vote
+- "A" / "B" / "C" on a Countdown reel → match by context (video question vs today's challenge; the pinned challenge uses the same A/B/C options, so if unclear, answer both briefly)
+- "haan" / "na" / "yes" / "no" → the mid-video yes/no question
+- "2/3", "3/3" → score
+- a number/expression → usually the END challenge (pinned); check which question it fits
+Always SAY which question you are answering ("the question in the video" / "the challenge"). Correct → praise; wrong → kind hint, and for a wrong mid-video vote, reveal the right line/team only if the reel's explanation already shows it (it always does by the end).
+
+## Reels (newest first)
+- Gullu ka Maths #1 (Samosa trap, caption starts "Samose ka daam"/"Samosa Trap"): mid-video haan/na → NA (₹10 +20% = ₹12, −20% = ₹9.60). Challenge: +50% then −50% → 25% loss.
+- Normal vs Smart #1 (sum of first 50 odd numbers): 50² = 2500. Challenge: first 20 odd numbers → 400.
+- Board Trap #3 (HCF × LCM, 3 numbers): Team P (Pinki) right — 2, 3, 4: HCF × LCM = 12 ≠ product 24; formula only for 2 numbers. Challenge: HCF(6, 8) = 2 ⇒ LCM(6, 8) = 24.
+- Countdown 67 din (x² + 4x + 4 = 0): video answer (B) 2 equal real roots (D = 0). Challenge 2x² + 3x + 5 = 0 → (C) no real roots (D = −31).
+- 3 Second Challenge #1: 15% of 200 = 30; √0.09 = 0.3; (−1)¹⁰¹ = −1. Bonus 25 × 44 = 1100. Scores like 3/3 → congratulate.
+- Galti Pakdo #1 (AP 3, 7, 11, … 10th term): mid-video answer LINE 3 (a + 10d is wrong, should be a + 9d → a₁₀ = 39; line 4 is wrong only because of line 3). Challenge: AP 2, 7, 12, … a₁₅ = 2 + 14 × 5 = 72.
+- Board Trap #2 (x² = 5x): x = 0 or 5 (never divide by x); P right, C wrong. Challenge x² = 7x → 0 or 7.
+- Board Trap #1 (√16): √16 = 4 (only positive); x² = 16 → ±4; challenge √25 = 5, x² = 25 → ±5.
+- Ganit Sir ki Maths Class #3: 75² = 5625. Class #2 / 43 × 47 short: 62 × 68 = 4216. Class #1: (x + 4)² = x² + 8x + 16.
+- Square Trick #1: 95² = 9025. Speed Trick #2: 86 × 11 = 946. % Ulta: 18% of 50 = 9.
+- 5 Galtiyan: (a − b)² = a² − 2ab + b². Pizza: 3 small (7") 36.75π > 1 large (12") 36π.
+- Quadratic reel: video 3x² − 8x + 5 = 0 → 1, 5/3; IG pinned 3x² − 7x + 4 = 0 → 1, 4/3; YT pinned x² − 7x + 12 = 0 → 3, 4.
+- Maths Quiz: Quadrant II; degree 7; 0.3̄ = 1/3; 115°; 65°. Recharge: ₹719/84 ≈ ₹8.56/day cheaper than ₹299/28 ≈ ₹10.68.
+- Lattu: cone height √(25² − 7²) = 24 cm. Patang: 60 ÷ sin 60° = 40√3 ≈ 69.3 m.
