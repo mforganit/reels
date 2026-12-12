@@ -29,3 +29,7 @@ Always SAY which question you are answering ("the question in the video" / "the 
 ## Gullu ka Maths #1 — Samosa (+20% then −20%) · 12 Dec
 - Mid-video question: "Daam wapas ₹10? HAAN ya NA" → correct: **NA** (₹10 → ₹12 → ₹9.60, i.e. 4% loss). "Haan" = wrong (hint: 2nd % is taken on the new price ₹12).
 - End challenge (pinned): +50% then −50% → **25% loss** (₹100 → ₹150 → ₹75).
+
+## Countdown #2 — 66 din (sum/product of zeroes) · 13 Dec 7 am
+- Mid-video question: x² − 7x + 10, α + β = ? (A) −7 (B) 7 (C) 10 → correct **(B) 7** (−b/a = 7; zeroes 2 and 5). "A" = wrong (hint: −b/a, b = −7, so −(−7) = 7).
+- End challenge (pinned): 2x² − 8x + 6, αβ = ? (A) 4 (B) 3 (C) −3 → **(B) 3** (c/a = 6/2; zeroes 1 and 3). "A" = that's the sum, not product.
