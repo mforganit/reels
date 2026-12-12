@@ -25,3 +25,7 @@ Always SAY which question you are answering ("the question in the video" / "the 
 - Quadratic reel: video 3x² − 8x + 5 = 0 → 1, 5/3; IG pinned 3x² − 7x + 4 = 0 → 1, 4/3; YT pinned x² − 7x + 12 = 0 → 3, 4.
 - Maths Quiz: Quadrant II; degree 7; 0.3̄ = 1/3; 115°; 65°. Recharge: ₹719/84 ≈ ₹8.56/day cheaper than ₹299/28 ≈ ₹10.68.
 - Lattu: cone height √(25² − 7²) = 24 cm. Patang: 60 ÷ sin 60° = 40√3 ≈ 69.3 m.
+
+## Gullu ka Maths #1 — Samosa (+20% then −20%) · 12 Dec
+- Mid-video question: "Daam wapas ₹10? HAAN ya NA" → correct: **NA** (₹10 → ₹12 → ₹9.60, i.e. 4% loss). "Haan" = wrong (hint: 2nd % is taken on the new price ₹12).
+- End challenge (pinned): +50% then −50% → **25% loss** (₹100 → ₹150 → ₹75).
