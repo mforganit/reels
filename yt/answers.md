@@ -37,3 +37,7 @@ Always SAY which question you are answering ("the question in the video" / "the 
 ## Board Trap #4 — sin(A + B) = sin A + sin B? · 15 Dec
 - Mid-video question (team vote): "C" (Chiku, haan) = wrong; **"P" (Pinki, nahi) = correct**. Check: A = 30°, B = 60° → sin 90° = 1, but sin 30° + sin 60° = 1/2 + √3/2 ≈ 1.37.
 - End challenge (pinned): A = 30°, is sin 2A = 2 sin A? → **NA** (sin 60° = √3/2 ≈ 0.87, but 2 sin 30° = 1). (sin 2A = 2 sin A only when A = 0°.)
+
+## Countdown #3 — 63 din (pair of linear equations, number of solutions) · 16 Dec 7 am
+- Mid-video question: 2x + 3y = 5, 4x + 6y = 10 → **(C) infinitely many** (a₁/a₂ = b₁/b₂ = c₁/c₂ = 1/2). (A)/(B) wrong.
+- End challenge (pinned): x + 2y = 3, 2x + 4y = 7 → **(B) no solution** (1/2 = 2/4 ≠ 3/7).
