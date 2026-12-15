@@ -41,3 +41,7 @@ Always SAY which question you are answering ("the question in the video" / "the 
 ## Countdown #3 — 63 din (pair of linear equations, number of solutions) · 16 Dec 7 am
 - Mid-video question: 2x + 3y = 5, 4x + 6y = 10 → **(C) infinitely many** (a₁/a₂ = b₁/b₂ = c₁/c₂ = 1/2). (A)/(B) wrong.
 - End challenge (pinned): x + 2y = 3, 2x + 4y = 7 → **(B) no solution** (1/2 = 2/4 ≠ 3/7).
+
+## Ganit Sir ki Class #4 — 97² near-100 trick · 16 Dec 8 pm
+- Mid-video question: 97² = ? → **9409** (100 − 97 = 3; 97 − 3 = 94; 3² = 09).
+- End challenge (pinned): 96² = ? → **9216** (100 − 96 = 4; 96 − 4 = 92; 4² = 16). Common wrong: 9206 / 926 → hint: kami² ko 2 digit mein likho.
