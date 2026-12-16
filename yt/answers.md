@@ -57,3 +57,7 @@ Always SAY which question you are answering ("the question in the video" / "the 
 ## Ganit Sir ki Class #5 — (a + b)² picture proof · 17 Dec 5 pm
 - No mid-video quiz; viewers may comment the formula or "samajh aaya".
 - End challenge (pinned): "(a − b)² ka picture kaisa hoga?" → big square of side a; cut a strip of width b on two sides; (a − b)² = a² − 2ab + b² (remove two a×b strips, but the b² corner got removed twice, so add b² back). Praise any reasonable description; correct formula a² − 2ab + b².
+
+## Board Trap #5 — Probability 1.2? · 17 Dec 8 pm
+- Mid-video question (team vote): "C" (Chiku, haan) = wrong; **"P" (Pinki, nahi) = correct**. 0 ≤ P(E) ≤ 1 because favourable outcomes can't exceed total outcomes.
+- End challenge (pinned): which cannot be a probability: 0.7, −0.2, 1 → **−0.2** (probability is never negative). 1 is allowed (sure event).
