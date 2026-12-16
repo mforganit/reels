@@ -45,3 +45,7 @@ Always SAY which question you are answering ("the question in the video" / "the 
 ## Ganit Sir ki Class #4 — 97² near-100 trick · 16 Dec 8 pm
 - Mid-video question: 97² = ? → **9409** (100 − 97 = 3; 97 − 3 = 94; 3² = 09).
 - End challenge (pinned): 96² = ? → **9216** (100 − 96 = 4; 96 − 4 = 92; 4² = 16). Common wrong: 9206 / 926 → hint: kami² ko 2 digit mein likho.
+
+## Gullu ka Maths #2 — Sale trap (50% + 20% off) · 16 Dec 5 pm
+- Mid-video question: "₹1000 shirt, 50% off + 20% extra off = 70% off / ₹300? SAHI ya GALAT?" → **GALAT** (₹1000 → ₹500 → ₹400, total 60% off). "Sahi" = wrong (hint: 2nd % lagta hai naye daam ₹500 par).
+- End challenge (pinned): 40% off then 25% extra off = total? → **55% off** (₹100 → ₹60 → ₹45). Common wrong: 65%.
