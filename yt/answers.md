@@ -53,3 +53,7 @@ Always SAY which question you are answering ("the question in the video" / "the 
 ## Countdown #4 — 62 din (distance formula) · 17 Dec 7 am
 - Mid-video question: distance between (0, 0) and (3, 4)? (A) 7 (B) 5 (C) 25 → **(B) 5** (√(9 + 16) = √25). "C" = forgot the root; "A" = just added 3 + 4.
 - End challenge (pinned): distance between (1, 2) and (4, 6)? (A) 5 (B) 7 (C) 25 → **(A) 5** (√(3² + 4²) = 5).
+
+## Ganit Sir ki Class #5 — (a + b)² picture proof · 17 Dec 5 pm
+- No mid-video quiz; viewers may comment the formula or "samajh aaya".
+- End challenge (pinned): "(a − b)² ka picture kaisa hoga?" → big square of side a; cut a strip of width b on two sides; (a − b)² = a² − 2ab + b² (remove two a×b strips, but the b² corner got removed twice, so add b² back). Praise any reasonable description; correct formula a² − 2ab + b².
