@@ -61,3 +61,9 @@ Always SAY which question you are answering ("the question in the video" / "the 
 ## Board Trap #5 — Probability 1.2? · 17 Dec 8 pm
 - Mid-video question (team vote): "C" (Chiku, haan) = wrong; **"P" (Pinki, nahi) = correct**. 0 ≤ P(E) ≤ 1 because favourable outcomes can't exceed total outcomes.
 - End challenge (pinned): which cannot be a probability: 0.7, −0.2, 1 → **−0.2** (probability is never negative). 1 is allowed (sure event).
+
+## Can You Solve? #1 (18 Dec 5 PM) — 2^x = 32, 2^(x−1) = ?
+Answer: B) 16. 2^x = 32 = 2^5 ⇒ x = 5 ⇒ 2^(x−1) = 2^4 = 16. (Shortcut: 2^(x−1) = 2^x ÷ 2 = 32 ÷ 2 = 16.) Gullu's 31 is wrong (subtracting 1 from 32).
+
+## Can You Solve? #2 (19 Dec 5 PM) — x² = 49, x = ?
+Answer: C) ±7. 7² = 49 and (−7)² = 49, so x = 7 or x = −7. Gullu's "sirf 7" misses −7. (Note: √49 = 7 only; but the equation x² = 49 has two roots.)
