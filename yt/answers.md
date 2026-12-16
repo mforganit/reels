@@ -49,3 +49,7 @@ Always SAY which question you are answering ("the question in the video" / "the 
 ## Gullu ka Maths #2 — Sale trap (50% + 20% off) · 16 Dec 5 pm
 - Mid-video question: "₹1000 shirt, 50% off + 20% extra off = 70% off / ₹300? SAHI ya GALAT?" → **GALAT** (₹1000 → ₹500 → ₹400, total 60% off). "Sahi" = wrong (hint: 2nd % lagta hai naye daam ₹500 par).
 - End challenge (pinned): 40% off then 25% extra off = total? → **55% off** (₹100 → ₹60 → ₹45). Common wrong: 65%.
+
+## Countdown #4 — 62 din (distance formula) · 17 Dec 7 am
+- Mid-video question: distance between (0, 0) and (3, 4)? (A) 7 (B) 5 (C) 25 → **(B) 5** (√(9 + 16) = √25). "C" = forgot the root; "A" = just added 3 + 4.
+- End challenge (pinned): distance between (1, 2) and (4, 6)? (A) 5 (B) 7 (C) 25 → **(A) 5** (√(3² + 4²) = 5).
