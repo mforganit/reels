@@ -75,3 +75,11 @@ Challenge: tan 45° + sin 90° = ? (A) 1 (B) 2 (C) 0 → (B) 2 (1 + 1).
 ## Countdown #6 (60 din, 19 Dec 7 AM) — Mid-point formula
 Video question: mid-point of (2, 4) and (6, 8)? (A) (4, 6) (B) (8, 12) (C) (2, 2) → (A) (4, 6).
 Challenge: mid-point of (−2, 3) and (4, 5)? (A) (1, 4) (B) (2, 8) (C) (3, 1) → (A) (1, 4) [(−2+4)/2 = 1, (3+5)/2 = 4].
+
+## Board PYQ #1 (18 Dec 8 PM) — CBSE 2024, Set 30/S/1, Q4 (A.P.)
+Video question: k + 7, 2k − 2, 2k + 6 consecutive A.P. terms ⇒ k = ? (A) 15 (B) 17 (C) 5 (D) 1 → (B) 17 [2(2k − 2) = 3k + 13 ⇒ k = 17; terms 24, 32, 40].
+Challenge (same paper Q1): x = 5 solves 2x² + (k − 1)x + 10 = 0 ⇒ k = ? → (B) −11 [50 + 5(k − 1) + 10 = 0 ⇒ 5k = −55].
+
+## Board Trap #6 (19 Dec 8 PM) — Solid hemisphere TSA
+Video question: 2πr² (Team Chiku) or 3πr² (Team Pinki)? → P (Pinki) right: TSA = 2πr² + πr² = 3πr²; CSA = 2πr².
+Challenge: r = 7 cm, solid hemisphere TSA? (A) 308 (B) 462 (C) 154 cm² → (B) 462 [3 × 22/7 × 49]. 308 = CSA only, 154 = base only.
