@@ -67,3 +67,11 @@ Answer: B) 16. 2^x = 32 = 2^5 ⇒ x = 5 ⇒ 2^(x−1) = 2^4 = 16. (Shortcut: 2^(
 
 ## Can You Solve? #2 (19 Dec 5 PM) — x² = 49, x = ?
 Answer: C) ±7. 7² = 49 and (−7)² = 49, so x = 7 or x = −7. Gullu's "sirf 7" misses −7. (Note: √49 = 7 only; but the equation x² = 49 has two roots.)
+
+## Countdown #5 (61 din, 18 Dec 7 AM) — Trigonometry
+Video question: sin 30° + cos 60° = ? (A) 1 (B) 1/2 (C) √3/2 → (A) 1 (1/2 + 1/2).
+Challenge: tan 45° + sin 90° = ? (A) 1 (B) 2 (C) 0 → (B) 2 (1 + 1).
+
+## Countdown #6 (60 din, 19 Dec 7 AM) — Mid-point formula
+Video question: mid-point of (2, 4) and (6, 8)? (A) (4, 6) (B) (8, 12) (C) (2, 2) → (A) (4, 6).
+Challenge: mid-point of (−2, 3) and (4, 5)? (A) (1, 4) (B) (2, 8) (C) (3, 1) → (A) (1, 4) [(−2+4)/2 = 1, (3+5)/2 = 4].
