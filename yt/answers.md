@@ -83,3 +83,7 @@ Challenge (same paper Q1): x = 5 solves 2x² + (k − 1)x + 10 = 0 ⇒ k = ? →
 ## Board Trap #6 (19 Dec 8 PM) — Solid hemisphere TSA
 Video question: 2πr² (Team Chiku) or 3πr² (Team Pinki)? → P (Pinki) right: TSA = 2πr² + πr² = 3πr²; CSA = 2πr².
 Challenge: r = 7 cm, solid hemisphere TSA? (A) 308 (B) 462 (C) 154 cm² → (B) 462 [3 × 22/7 × 49]. 308 = CSA only, 154 = base only.
+
+## Motivation #1 — Maths se darr lagta hai? (21 Dec 5 PM)
+Video question: A.P. 2, 5, 8, ? → 11 (d = 3). Plan in reel: week 1 → 5 questions/day, week 2 → 10, from week 3 → 15–20 (1.5–2 hours maths); mistakes notebook revised every Sunday; easy chapters first (Real Numbers, A.P., Coordinate Geometry). 58 days left on 21 Dec.
+Pinned comment asks which chapter scares them most — reply kindly, suggest 1 small start step for that chapter, invite to send BOOK in DM.
