@@ -97,3 +97,11 @@ Answer: B) 2/7. 366 days = 52 weeks + 2 extra days; 7 possible pairs (Sun-Mon, M
 
 ## Ganit Sir Class #6 (20 Dec 8 PM) — (a − b)² visual proof
 Video: (a − b)² = a² − 2ab + b² (not a² − b²). Challenge: 99² = ? → 9801 [(100 − 1)² = 10000 − 200 + 1].
+
+## Countdown #8 (58 din, 21 Dec 7 AM) — Trig table trick
+Trick: write 0,1,2,3,4 under 0°,30°,45°,60°,90° → ÷4 → √ → sin = 0, 1/2, 1/√2, √3/2, 1; cos = reverse; tan = sin/cos = 0, 1/√3, 1, √3, not defined.
+Challenge: sin 45° × cos 45° = ? (A) 1 (B) 1/2 (C) √2 → (B) 1/2 [(1/√2)(1/√2)].
+
+## Maths Magic #1 (21 Dec 8 PM) — Think of a number
+Steps: think x, double (2x), +10, half (x + 5), − x → always 5. Comments like "mera bhi 5 aaya" / "5" → praise, explain briefly with algebra.
+Challenge: with +20 instead of +10 → answer 10 [(2x + 20)/2 − x = 10]. People sharing their number → thank them, say it always gives 5.
