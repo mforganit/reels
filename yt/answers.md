@@ -87,3 +87,13 @@ Challenge: r = 7 cm, solid hemisphere TSA? (A) 308 (B) 462 (C) 154 cm² → (B) 
 ## Motivation #1 — Maths se darr lagta hai? (21 Dec 5 PM)
 Video question: A.P. 2, 5, 8, ? → 11 (d = 3). Plan in reel: week 1 → 5 questions/day, week 2 → 10, from week 3 → 15–20 (1.5–2 hours maths); mistakes notebook revised every Sunday; easy chapters first (Real Numbers, A.P., Coordinate Geometry). 58 days left on 21 Dec.
 Pinned comment asks which chapter scares them most — reply kindly, suggest 1 small start step for that chapter, invite to send BOOK in DM.
+
+## Countdown #7 (59 din, 20 Dec 7 AM) — Mean
+Video question: mean of first 10 natural numbers? (A) 5 (B) 5.5 (C) 10 → (B) 5.5 [55 ÷ 10; or (n + 1)/2].
+Challenge: mean of first 20 natural numbers? (A) 10 (B) 10.5 (C) 21 → (B) 10.5 [(20 + 1)/2].
+
+## Can You Solve? #3 (20 Dec 5 PM) — 53 Sundays in a leap year (idea from @Kvanime108's comment)
+Answer: B) 2/7. 366 days = 52 weeks + 2 extra days; 7 possible pairs (Sun-Mon, Mon-Tue, …, Sat-Sun); 2 contain Sunday (Sat-Sun, Sun-Mon) → 2/7. Gullu's 53/366 is wrong (counts days, not the extra-day pairs).
+
+## Ganit Sir Class #6 (20 Dec 8 PM) — (a − b)² visual proof
+Video: (a − b)² = a² − 2ab + b² (not a² − b²). Challenge: 99² = ? → 9801 [(100 − 1)² = 10000 − 200 + 1].
