@@ -105,3 +105,21 @@ Challenge: sin 45° × cos 45° = ? (A) 1 (B) 1/2 (C) √2 → (B) 1/2 [(1/√2)
 ## Maths Magic #1 (21 Dec 8 PM) — Think of a number
 Steps: think x, double (2x), +10, half (x + 5), − x → always 5. Comments like "mera bhi 5 aaya" / "5" → praise, explain briefly with algebra.
 Challenge: with +20 instead of +10 → answer 10 [(2x + 20)/2 − x = 10]. People sharing their number → thank them, say it always gives 5.
+
+## Countdown #9 (57 din, 22 Dec 7 AM) — Solid hemisphere TSA (r = 14)
+Video question: r = 14 cm, TSA? (A) 1232 (B) 1848 (C) 2464 cm² → (B) 1848 [3πr² = 3 × 22/7 × 196]. 1232 = CSA only (2πr²), 2464 = sphere (4πr²).
+Challenge: open hemispherical bowl, r = 7 cm, inside area to paint? (A) 308 (B) 462 (C) 154 cm² → (A) 308 [open bowl = only curved surface = 2πr² = 2 × 22/7 × 49]. 462 would add a lid that isn't there.
+
+## Can You Solve? #4 (22 Dec 5 PM) — (x − 3)² = 49
+Answer: D) 10, −4. x − 3 = ±7 → x = 10 or x = −4. Gullu's 10 misses the negative root. Check: (−4 − 3)² = (−7)² = 49 ✓.
+
+## Board Trap #7 (22 Dec 8 PM) — Distance from origin
+Video question: (−6, 8) from origin? (A) 2 (B) 10 (C) 14 → (B) 10 [√(36 + 64) = √100].
+Challenge: distance between (1, 2) and (4, 6)? (A) 5 (B) 7 (C) 25 → (A) 5 [√(3² + 4²) = √25]. 7 = 3 + 4 (trap), 25 forgot the root.
+
+## Countdown #10 (56 din, 23 Dec 7 AM) — Prime on a die
+Video question: P(prime) on a die? (A) 1/2 (B) 1/3 (C) 2/3 → (A) 1/2 [primes 2, 3, 5 → 3/6]. 2/3 counts 1 as prime (wrong).
+Challenge: number from 1 to 20, P(prime)? (A) 2/5 (B) 9/20 (C) 1/2 → (A) 2/5 [primes 2, 3, 5, 7, 11, 13, 17, 19 = 8 → 8/20]. 9/20 counts 1 as prime.
+
+## Can You Solve? #5 (23 Dec 8 PM) — 2-digit numbers divisible by 3
+Answer: B) 30. A.P. 12, 15, …, 99 → n = (99 − 12)/3 + 1 = 30. Gullu's 33 = 99 ÷ 3 also counts 3, 6, 9 (1-digit).
