@@ -128,3 +128,15 @@ Answer: B) 30. A.P. 12, 15, …, 99 → n = (99 − 12)/3 + 1 = 30. Gullu's 33 =
 No maths question. Book requests → link in our Instagram bio (Volume 1 Algebra + Volume 2 Geometry & Trigonometry, both FREE).
 
 NOTE (22 Dec): posting schedule is now 2 reels/day — 7 AM and 7 PM IST. Can You Solve answers are revealed at 7 PM the day after posting.
+
+## Countdown #11 (55 din, 24 Dec 7 AM) — Irrational number
+Video question: Which is irrational? (A) √16 (B) 0.25 (C) √5 → (C) √5. √16 = 4 and 0.25 = 1/4 are rational.
+Challenge: (2 + √3) + (2 − √3) = ? (A) Rational (B) Irrational → (A) Rational (= 4).
+
+## Countdown #12 (54 din, 25 Dec 7 AM) — Degree of a product
+Video question: degree of (x² + 1)(x³ − 2)? (A) 6 (B) 5 (C) 3 → (B) 5 (x²·x³ = x⁵; degrees add). 6 = multiplying degrees (trap).
+Challenge: degree of (x³ + 1)²? (A) 9 (B) 6 (C) 5 → (B) 6 (x³·x³ = x⁶).
+
+## Countdown #13 (53 din, 26 Dec 7 AM) — BPT (Thales)
+Video question: DE ∥ BC, AD = 2, DB = 3, AE = 4, EC = ? (A) 5 (B) 6 (C) 8/3 → (B) 6 (2/3 = 4/EC). 8/3 = ratio flipped (trap).
+Challenge: AD = 3, DB = 6, AE = 2 ⇒ EC = ? (A) 4 (B) 5 (C) 1 → (A) 4 (3/6 = 2/EC).
