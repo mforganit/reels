@@ -140,3 +140,5 @@ Challenge: degree of (x³ + 1)²? (A) 9 (B) 6 (C) 5 → (B) 6 (x³·x³ = x⁶).
 ## Countdown #13 (53 din, 26 Dec 7 AM) — BPT (Thales)
 Video question: DE ∥ BC, AD = 2, DB = 3, AE = 4, EC = ? (A) 5 (B) 6 (C) 8/3 → (B) 6 (2/3 = 4/EC). 8/3 = ratio flipped (trap).
 Challenge: AD = 3, DB = 6, AE = 2 ⇒ EC = ? (A) 4 (B) 5 (C) 1 → (A) 4 (3/6 = 2/EC).
+
+## Note 25 Dec: Board Trap #7 (distance from origin) NOT posted — repeat of Countdown 62 (distance formula). Can You Solve #5 posted 25 Dec 7 PM instead (answer 26 Dec ~7:10 PM).
