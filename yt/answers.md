@@ -142,3 +142,6 @@ Video question: DE ∥ BC, AD = 2, DB = 3, AE = 4, EC = ? (A) 5 (B) 6 (C) 8/3 �
 Challenge: AD = 3, DB = 6, AE = 2 ⇒ EC = ? (A) 4 (B) 5 (C) 1 → (A) 4 (3/6 = 2/EC).
 
 ## Note 25 Dec: Board Trap #7 (distance from origin) NOT posted — repeat of Countdown 62 (distance formula). Can You Solve #5 posted 25 Dec 7 PM instead (answer 26 Dec ~7:10 PM).
+
+## Can You Solve? #6 (26 Dec 7 PM; answer 27 Dec ~7:10 PM) — Tangent length (Circles)
+Question: circle radius r = 3 cm, OP = 5 cm (P outside), tangent PT = ? (A) 8 cm (B) 2 cm (C) 4 cm (D) √34 → (C) 4 cm. OT ⊥ PT ⇒ PT² = OP² − OT² = 25 − 9 = 16 ⇒ PT = 4. Gullu added 3 + 5 = 8 (wrong). Before the reveal give hints only.
