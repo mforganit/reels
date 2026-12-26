@@ -145,3 +145,10 @@ Challenge: AD = 3, DB = 6, AE = 2 ⇒ EC = ? (A) 4 (B) 5 (C) 1 → (A) 4 (3/6 = 
 
 ## Can You Solve? #6 (26 Dec 7 PM; answer 27 Dec ~7:10 PM) — Tangent length (Circles)
 Question: circle radius r = 3 cm, OP = 5 cm (P outside), tangent PT = ? (A) 8 cm (B) 2 cm (C) 4 cm (D) √34 → (C) 4 cm. OT ⊥ PT ⇒ PT² = OP² − OT² = 25 − 9 = 16 ⇒ PT = 4. Gullu added 3 + 5 = 8 (wrong). Before the reveal give hints only.
+
+## Countdown #14 (52 din, 27 Dec 1 PM) — Area of sector
+Video question: r = 7 cm, θ = 90°, area of sector? (A) 38.5 cm² (B) 154 cm² (C) 77 cm² → (A) 38.5 cm² = (90/360) × (22/7) × 49. 154 = full circle (trap).
+Challenge: r = 6 cm, θ = 60°, area of sector? (A) 6π (B) 12π (C) 36π → (A) 6π cm² = (60/360) × π × 36.
+
+## Can You Solve? #7 (27 Dec 7 PM; answer 28 Dec ~7:10 PM) — Red king from a deck of 52
+Options: A) 1/26 B) 1/13 C) 1/52 D) 1/2 → (A) 1/26 (only 2 red kings: hearts, diamonds; 2/52). Gullu counted all 4 kings (1/13, wrong). Before the reveal give hints only.
