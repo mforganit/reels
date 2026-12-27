@@ -152,3 +152,12 @@ Challenge: r = 6 cm, θ = 60°, area of sector? (A) 6π (B) 12π (C) 36π → (A
 
 ## Can You Solve? #7 (27 Dec 7 PM; answer 28 Dec ~7:10 PM) — Red king from a deck of 52
 Options: A) 1/26 B) 1/13 C) 1/52 D) 1/2 → (A) 1/26 (only 2 red kings: hearts, diamonds; 2/52). Gullu counted all 4 kings (1/13, wrong). Before the reveal give hints only.
+
+## Countdown #15 (51 din, 28 Dec 1 PM) — HCF × LCM (Real Numbers)
+- Mid question: HCF(a, b) = 6, a × b = 432 ⇒ LCM = ? Options (A) 72 (B) 2592 (C) 36. Correct: (A) 72, because HCF × LCM = a × b ⇒ LCM = 432/6 = 72. (B) 2592 = 432 × 6 is the trap.
+- End challenge (pinned): HCF = 4, LCM = 120, a = 24 ⇒ b = ? (A) 20 (B) 480 (C) 5. Correct: (A) 20, because b = 4 × 120 / 24 = 20. Check: HCF(24, 20) = 4, LCM = 120.
+- Pinki Point: HCF × LCM = product works only for TWO numbers.
+
+## Can You Solve? #8 (28 Dec 7 PM; answer 29 Dec ~7:10 PM) — Volume of a cone
+- Cone: r = 3 cm, h = 7 cm ⇒ Volume = ? A) 66 cm³ B) 198 cm³ C) 22 cm³ D) 132 cm³.
+- Correct: A) 66 cm³, because V = (1/3)πr²h = (1/3) × (22/7) × 9 × 7 = 66 cm³. Gullu said 198 (forgot 1/3 — that is the cylinder's volume). Before the reveal: hint only ("cone = 1/3 of cylinder").
