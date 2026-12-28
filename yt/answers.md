@@ -161,3 +161,11 @@ Options: A) 1/26 B) 1/13 C) 1/52 D) 1/2 → (A) 1/26 (only 2 red kings: hearts, 
 ## Can You Solve? #8 (28 Dec 7 PM; answer 29 Dec ~7:10 PM) — Volume of a cone
 - Cone: r = 3 cm, h = 7 cm ⇒ Volume = ? A) 66 cm³ B) 198 cm³ C) 22 cm³ D) 132 cm³.
 - Correct: A) 66 cm³, because V = (1/3)πr²h = (1/3) × (22/7) × 9 × 7 = 66 cm³. Gullu said 198 (forgot 1/3 — that is the cylinder's volume). Before the reveal: hint only ("cone = 1/3 of cylinder").
+
+## Countdown #16 (50 din, 29 Dec 1 PM) — Equal roots (Quadratic Equations)
+- Mid question: x² − 6x + k = 0 has equal roots ⇒ k = ? Options (A) 9 (B) 36 (C) 6. Correct: (A) 9, because D = b² − 4ac = 36 − 4k = 0 ⇒ k = 9. (B) 36 = forgot the 4 (trap); (C) 6 = just b.
+- End challenge (pinned): 2x² + kx + 2 = 0 has equal roots, k > 0 ⇒ k = ? (A) 4 (B) 16 (C) 2. Correct: (A) 4, because k² − 16 = 0 ⇒ k = ±4, and k > 0 ⇒ k = 4.
+
+## Can You Solve? #9 (29 Dec 7 PM; answer 30 Dec ~7:10 PM) — Trigonometric ratios
+- If tan θ = 3/4, then sin θ = ? A) 3/5 B) 4/5 C) 3/4 D) 5/3.
+- Correct: A) 3/5, because opposite = 3, adjacent = 4 ⇒ hypotenuse = √(9 + 16) = 5 ⇒ sin θ = 3/5. Gullu said 3/4 (that is tan θ). B) 4/5 = cos θ. Before the reveal: hint only ("pehle hypotenuse nikalo").
