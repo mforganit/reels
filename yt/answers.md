@@ -169,3 +169,11 @@ Options: A) 1/26 B) 1/13 C) 1/52 D) 1/2 → (A) 1/26 (only 2 red kings: hearts, 
 ## Can You Solve? #9 (29 Dec 7 PM; answer 30 Dec ~7:10 PM) — Trigonometric ratios
 - If tan θ = 3/4, then sin θ = ? A) 3/5 B) 4/5 C) 3/4 D) 5/3.
 - Correct: A) 3/5, because opposite = 3, adjacent = 4 ⇒ hypotenuse = √(9 + 16) = 5 ⇒ sin θ = 3/5. Gullu said 3/4 (that is tan θ). B) 4/5 = cos θ. Before the reveal: hint only ("pehle hypotenuse nikalo").
+
+## Countdown #17 (49 din, 30 Dec 1 PM) — Section formula (Coordinate Geometry)
+- Mid question: P divides A(2, 1), B(8, 7) in 1 : 2 ⇒ P = ? Options (A) (4, 3) (B) (6, 5) (C) (5, 4). Correct: (A) (4, 3), because x = (1·8 + 2·2)/3 = 4, y = (1·7 + 2·1)/3 = 3. (B) = ratio reversed (trap); (C) = midpoint.
+- End challenge (pinned): A(−1, 3), B(5, 9), P divides AB in 2 : 1 ⇒ P = ? (A) (3, 7) (B) (1, 5) (C) (2, 6). Correct: (A) (3, 7), because x = (2·5 + 1·(−1))/3 = 3, y = (2·9 + 1·3)/3 = 7. (B) = ratio reversed; (C) = midpoint.
+
+## Can You Solve? #10 (30 Dec 7 PM; answer 31 Dec ~7:10 PM) — Mode (Statistics)
+- Data 2, 3, 3, 5, 7, 3, 5 ⇒ Mode = ? A) 3 B) 5 C) 4 D) 7.
+- Correct: A) 3 (appears 3 times; 5 appears twice). Gullu said 4 = the mean (28 ÷ 7). Before the reveal: hint only ("mode = most frequent value").
