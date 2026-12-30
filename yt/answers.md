@@ -177,3 +177,11 @@ Options: A) 1/26 B) 1/13 C) 1/52 D) 1/2 → (A) 1/26 (only 2 red kings: hearts, 
 ## Can You Solve? #10 (30 Dec 7 PM; answer 31 Dec ~7:10 PM) — Mode (Statistics)
 - Data 2, 3, 3, 5, 7, 3, 5 ⇒ Mode = ? A) 3 B) 5 C) 4 D) 7.
 - Correct: A) 3 (appears 3 times; 5 appears twice). Gullu said 4 = the mean (28 ÷ 7). Before the reveal: hint only ("mode = most frequent value").
+
+## Countdown #18 (48 din, 31 Dec 1 PM) — sin θ vs cos θ (Trigonometry)
+- Mid question (figure: right triangle, right angle bottom-right, θ at bottom-left, base 4, height 3, hypotenuse 5): sin θ = ? (A) 3/5 (B) 4/5 (C) 3/4. Correct: (A) 3/5 = opposite/hypotenuse. (B) 4/5 = cos θ (trap); (C) 3/4 = tan θ.
+- End challenge (pinned): same triangle ⇒ cos θ = ? (A) 4/5 (B) 3/5 (C) 5/4. Correct: (A) 4/5 = adjacent/hypotenuse.
+
+## Can You Solve? #11 (31 Dec 7 PM; answer 1 Jan ~7:10 PM) — Angle between tangents (Circles)
+- Tangents PA and PB from external point P to a circle with centre O, ∠APB = 70° ⇒ ∠AOB = ? A) 110° B) 70° C) 140° D) 90°.
+- Correct: A) 110°, because OA ⊥ PA and OB ⊥ PB, so in quadrilateral OAPB: ∠AOB = 360° − 90° − 90° − 70° = 110°. Gullu said 70°. Before the reveal: hint only ("tangent ⊥ radius, quadrilateral angle sum 360°").
