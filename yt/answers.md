@@ -185,3 +185,11 @@ Options: A) 1/26 B) 1/13 C) 1/52 D) 1/2 → (A) 1/26 (only 2 red kings: hearts, 
 ## Can You Solve? #11 (31 Dec 7 PM; answer 1 Jan ~7:10 PM) — Angle between tangents (Circles)
 - Tangents PA and PB from external point P to a circle with centre O, ∠APB = 70° ⇒ ∠AOB = ? A) 110° B) 70° C) 140° D) 90°.
 - Correct: A) 110°, because OA ⊥ PA and OB ⊥ PB, so in quadrilateral OAPB: ∠AOB = 360° − 90° − 90° − 70° = 110°. Gullu said 70°. Before the reveal: hint only ("tangent ⊥ radius, quadrilateral angle sum 360°").
+
+## Countdown #19 (47 din, 1 Jan 1 PM) — CSA of a cylinder (Surface Areas and Volumes)
+- Mid question (figure: cylinder r = 14 cm, h = 5 cm, π = 22/7): CSA = ? (A) 440 cm² (B) 3080 cm² (C) 220 cm². Correct: (A) 440 = 2πrh = 2 × 22/7 × 14 × 5. (B) 3080 = volume πr²h (trap); (C) 220 = πrh (forgot the 2).
+- End challenge (pinned): same cylinder ⇒ TSA = ? (A) 1672 cm² (B) 1056 cm² (C) 1232 cm². Correct: (A) 1672 = 2πr(r + h) = 2 × 22/7 × 14 × 19 = 440 + 1232. (B) 1056 = only one circle added; (C) 1232 = only the two circles.
+
+## Can You Solve? #12 (1 Jan 7 PM; answer 2 Jan ~7:10 PM) — Is 2027 prime? (Real Numbers)
+- Is 2027 a prime number? A) Yes, prime B) No, ÷ 3 C) No, ÷ 7 D) No, ÷ 11.
+- Correct: A) Yes. √2027 ≈ 45.02, and 2027 is not divisible by any prime up to 43 (checked by code: 2027 ÷ 3 leaves 2, ÷ 7 leaves 4, ÷ 11 leaves 3). Gullu said "divisible by 7" (2027 ÷ 7 = 289.57…). Before the reveal: hint only ("√2027 tak ke primes check karo").
