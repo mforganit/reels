@@ -193,3 +193,11 @@ Options: A) 1/26 B) 1/13 C) 1/52 D) 1/2 → (A) 1/26 (only 2 red kings: hearts, 
 ## Can You Solve? #12 (1 Jan 7 PM; answer 2 Jan ~7:10 PM) — Is 2027 prime? (Real Numbers)
 - Is 2027 a prime number? A) Yes, prime B) No, ÷ 3 C) No, ÷ 7 D) No, ÷ 11.
 - Correct: A) Yes. √2027 ≈ 45.02, and 2027 is not divisible by any prime up to 43 (checked by code: 2027 ÷ 3 leaves 2, ÷ 7 leaves 4, ÷ 11 leaves 3). Gullu said "divisible by 7" (2027 ÷ 7 = 289.57…). Before the reveal: hint only ("√2027 tak ke primes check karo").
+
+## Countdown #20 (46 din, Sat 2 Jan 7 AM) — Zeroes from a graph (Polynomials, geometrical meaning of zeroes)
+- Mid question (figure: parabola y = p(x) cutting the x-axis at x = −1 and x = 3, cutting the y-axis at (0, −3)): number of zeroes = ? (A) 2 (B) 3 (C) 1. Correct: (A) 2 — zeroes are only where the graph meets the x-axis. (B) 3 = wrongly counting the y-axis point.
+- End challenge (pinned; figure: parabola y = (x − 1)² touching the x-axis at one point): number of zeroes = ? (A) 1 (B) 2 (C) 0. Correct: (A) 1.
+
+## Can You Solve? #13 (Sat 2 Jan 7 PM; answer Sun 3 Jan ~7:10 PM) — Trigonometric identity
+- (sec θ − tan θ)(sec θ + tan θ) = ? A) 0 B) 1 C) 2 D) sec²θ.
+- Correct: B) 1, because (sec θ − tan θ)(sec θ + tan θ) = sec²θ − tan²θ = 1 (from 1 + tan²θ = sec²θ; checked numerically by code). Gullu said 0 ("cancel ho gaya"). Before the reveal: hint only ("1 + tan²θ = sec²θ yaad karo").
