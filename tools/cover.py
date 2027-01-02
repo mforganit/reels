@@ -16,7 +16,7 @@ body::after{{content:'';position:absolute;inset:0;background-image:linear-gradie
 .card{{position:absolute;left:60px;right:60px;top:430px;background:#fff;border:10px solid #F0D58E;border-radius:34px;padding:34px 30px;text-align:center;font-weight:900;box-shadow:0 20px 60px rgba(0,0,0,.4)}}
 .card .l2 span{{background:#FFD23F;border-radius:14px;padding:0 18px}}
 .cta{{position:absolute;left:60px;top:1330px;background:#1F8A4C;color:#fff;font-weight:900;font-size:56px;padding:20px 36px;border-radius:60px;border:5px solid #FFD23F}}
-.s{{position:absolute;right:-30px;bottom:0;height:820px}}
+.s{{position:absolute;right:-30px;bottom:0;height:820px;transform:scaleX(-1)}}
 .br{{position:absolute;left:60px;bottom:60px;color:#F0D58E;font-weight:900;font-size:46px}}
 </style></head><body>
 <img class="logo" src="file://{A}/logo.png">
