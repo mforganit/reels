@@ -201,3 +201,7 @@ Options: A) 1/26 B) 1/13 C) 1/52 D) 1/2 → (A) 1/26 (only 2 red kings: hearts, 
 ## Can You Solve? #13 (Sat 2 Jan 7 PM; answer Sun 3 Jan ~7:10 PM) — Trigonometric identity
 - (sec θ − tan θ)(sec θ + tan θ) = ? A) 0 B) 1 C) 2 D) sec²θ.
 - Correct: B) 1, because (sec θ − tan θ)(sec θ + tan θ) = sec²θ − tan²θ = 1 (from 1 + tan²θ = sec²θ; checked numerically by code). Gullu said 0 ("cancel ho gaya"). Before the reveal: hint only ("1 + tan²θ = sec²θ yaad karo").
+
+## Can You Solve? #14 (Sun 3 Jan 7 PM; answer Mon 4 Jan ~7:10 PM) — Median of raw data (Statistics)
+- Data: 8, 3, 11, 6, 4 ⇒ Median = ? A) 11 B) 6 C) 6.4 D) 8.
+- Correct: B) 6 — arrange first: 3, 4, 6, 8, 11 → middle value 6 (checked by code). Gullu took the unsorted middle value 11. C) 6.4 is the mean. Before the reveal: hint only ("pehle arrange karo").
